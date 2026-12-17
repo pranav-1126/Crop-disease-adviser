@@ -1,0 +1,12 @@
+fastapi
+python-multipart
+tensorflow
+pillow
+numpy
+uvicorn[standard]
+python-dotenv
+sentence-transformers
+chromadb
+langchain-core
+langchain-text-splitters
+langchain-google-genai

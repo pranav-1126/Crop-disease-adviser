@@ -1,0 +1,21 @@
+(Files starting with _ are ignored. One .txt per disease, in English, using this structure.)
+Disease:
+Crop:
+Classifier class:
+Type:
+Source:
+
+Description:
+
+Symptoms:
+
+Favourable Conditions:
+
+Management and Prevention:
+
+Chemical Control:
+
+Expected filenames (14): tomato_bacterial_spot, tomato_early_blight, tomato_late_blight, tomato_leaf_mold,
+tomato_septoria_leaf_spot, tomato_spider_mites_two_spotted, tomato_target_spot, tomato_yellow_leaf_curl_virus,
+tomato_mosaic_virus, potato_early_blight, potato_late_blight, corn_gray_leaf_spot, corn_common_rust,
+corn_northern_leaf_blight  (all .txt). No files for the 3 healthy classes.

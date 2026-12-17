@@ -1,0 +1,35 @@
+Disease: Corn Gray Leaf Spot
+Crop: Corn (Maize)
+Classifier class: Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot
+Causal pathogen: Cercospora zeae-maydis
+Type: Fungal disease
+Source: University of Minnesota Extension
+
+Description:
+Gray leaf spot is a fungal leaf disease of corn. It is favoured by humid conditions and can be more important in susceptible hybrids and fields with repeated corn production.
+
+Symptoms:
+- Rectangular or elongated lesions develop on leaves.
+- Lesions tend to have very distinct parallel edges.
+- Lesions become tan and later gray.
+- Severe disease can reduce green leaf area and photosynthetic capacity.
+
+Favourable Conditions:
+- Moderate to warm temperatures.
+- Long periods of high humidity or wet weather.
+- Prolonged leaf wetness.
+- Minimum tillage and continuous corn can increase disease risk because the pathogen survives on surface residue.
+
+Management and Prevention:
+- Choose hybrids with good resistance where available.
+- Rotate corn with non-corn crops when practical.
+- Manage surface residue where appropriate to reduce inoculum.
+- Scout susceptible fields during periods of high humidity and disease risk.
+- Use good canopy and field management to reduce prolonged moisture.
+
+Chemical Control:
+Foliar fungicides can be useful in high-risk situations, especially in susceptible hybrids or where yield potential justifies treatment. Use only currently registered products and follow the local label.
+
+Source details:
+- University of Minnesota Extension, corn gray leaf spot guidance
+- University of Minnesota Extension, corn leaf disease diagnosis

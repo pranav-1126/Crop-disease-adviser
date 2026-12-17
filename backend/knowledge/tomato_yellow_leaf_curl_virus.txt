@@ -1,0 +1,38 @@
+Disease: Tomato Yellow Leaf Curl Virus
+Crop: Tomato
+Classifier class: Tomato___Tomato_Yellow_Leaf_Curl_Virus
+Causal agent: Tomato yellow leaf curl virus (TYLCV)
+Type: Viral disease
+Primary vector: Whiteflies, especially Bemisia species
+Source: UC IPM
+
+Description:
+Tomato yellow leaf curl is a viral disease that can cause severe stunting when plants are infected early.
+
+Symptoms:
+- Young leaves become small and curl upward.
+- Leaves may show strong crumpling and yellowing between veins and along margins.
+- Internodes become shortened.
+- Plants can become stunted and bushy.
+- Flowers may fail to develop normally and may drop.
+- Early infection can cause major growth reduction.
+
+Spread:
+- Mainly spread over short distances by whiteflies.
+- Infected transplants can move the virus over long distances.
+- Weed and volunteer hosts can contribute to virus persistence.
+
+Management and Prevention:
+- Use virus-free, healthy transplants.
+- Select TYLCV-resistant varieties where available.
+- Manage whiteflies using integrated pest management.
+- Remove severely infected plants when appropriate.
+- Control weeds and volunteer tomato plants that may act as hosts.
+- Use physical exclusion such as fine mesh protection where suitable.
+- Avoid moving infected plant material between fields.
+
+Chemical Control:
+There is no curative fungicide or insecticide that cures an infected plant. Insect and vector management can reduce spread, but whitefly control should be part of an integrated strategy.
+
+Source details:
+- UC IPM, "Tomato Yellow Leaf Curl"

@@ -1,0 +1,38 @@
+Disease: Potato Late Blight
+Crop: Potato
+Classifier class: Potato___Late_blight
+Causal pathogen: Phytophthora infestans
+Type: Oomycete disease
+Source: TNAU Agritech Portal; University of Minnesota Extension
+
+Description:
+Potato late blight is a serious disease that can rapidly damage foliage and tubers under cool, wet conditions.
+
+Symptoms:
+- Large irregular olive, green-gray, brown or dark lesions occur on leaves.
+- Lesions are not limited by major leaf veins.
+- In wet weather, whitish growth may develop on infected tissue.
+- Petioles and stems may become infected and shrivel.
+- Tubers develop irregular sunken brown to purple lesions.
+- Internal tuber tissue can show reddish-brown dry rot.
+
+Favourable Conditions:
+- Cool temperatures.
+- High relative humidity.
+- Rain, dew and prolonged leaf wetness.
+- Cloudy, wet periods followed by continued moisture.
+
+Management and Prevention:
+- Use healthy seed tubers and avoid planting visibly infected tubers.
+- Scout regularly during cool and wet weather.
+- Improve drainage and reduce prolonged leaf wetness.
+- Avoid damaging tubers at harvest.
+- Destroy or properly manage infected volunteers and crop residue where practical.
+- Use resistant or tolerant varieties where available.
+
+Chemical Control:
+Protective fungicides are commonly used when disease risk is high. TNAU has historically listed products such as mancozeb or zineb for potato late blight, but current product registration, label directions and resistance-management guidance must be checked locally before use.
+
+Source details:
+- TNAU Agritech Portal, "Late blight of potato"
+- University of Minnesota Extension, potato late blight diagnosis

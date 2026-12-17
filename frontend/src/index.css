@@ -1,0 +1,4 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { @apply bg-green-50/40 text-gray-800 antialiased; font-family: system-ui, "Segoe UI", Roboto, sans-serif; }

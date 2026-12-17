@@ -1,0 +1,36 @@
+Disease: Tomato Septoria Leaf Spot
+Crop: Tomato
+Classifier class: Tomato___Septoria_leaf_spot
+Causal pathogen: Septoria lycopersici
+Type: Fungal disease
+Source: University of Minnesota Extension
+
+Description:
+Septoria leaf spot is a fungal disease that commonly begins on lower, older tomato foliage and can cause significant defoliation when conditions favour disease.
+
+Symptoms:
+- Small circular leaf spots develop, often less than a few millimetres across.
+- Spots have a dark border and a tan or gray center.
+- Small black dots may appear in the center of mature spots.
+- The disease can spread upward from older leaves to younger foliage.
+- Severe infection can cause extensive leaf loss.
+
+Favourable Conditions:
+- High humidity.
+- Prolonged leaf wetness.
+- Moderate temperatures and rainy weather.
+- Splashing water can spread spores between plants.
+
+Management and Prevention:
+- Remove infected lower leaves and crop debris where practical.
+- Avoid working among plants while foliage is wet.
+- Use drip or other irrigation methods that reduce leaf wetness.
+- Improve spacing and air circulation.
+- Rotate crops where practical and avoid repeated tomato planting in the same location.
+- Use resistant or tolerant varieties if available.
+
+Chemical Control:
+Protective fungicides may be used where registered. Follow current local labels and resistance-management recommendations.
+
+Source details:
+- University of Minnesota Extension, tomato disease diagnosis: "Septoria Leaf Spot"

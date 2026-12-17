@@ -1,0 +1,39 @@
+Disease: Tomato Target Spot
+Crop: Tomato
+Classifier class: Tomato___Target_Spot
+Causal pathogen: Corynespora cassiicola
+Type: Fungal disease
+Source: Pacific Pests, Pathogens & Weeds; Bayer Agronomic Spotlight
+
+Description:
+Tomato target spot is an important disease in tropical and subtropical production. It can cause defoliation and fruit spotting.
+
+Symptoms:
+- Disease commonly starts on older leaves and moves upward.
+- Small irregular spots may develop a yellow margin.
+- Larger lesions may develop concentric rings or a target-like pattern.
+- Lesions can enlarge and merge, causing significant leaf damage.
+- Fruit may also develop spots that reduce marketability.
+
+Favourable Conditions:
+- Warm, wet and humid conditions.
+- Prolonged leaf wetness.
+- Spores can spread with wind-driven rain.
+- Dense crop canopies can favour disease development.
+
+Management and Prevention:
+- Inspect seedlings before planting.
+- Avoid placing new crops beside heavily infected older crops where practical.
+- Improve airflow and reduce prolonged leaf wetness.
+- Avoid overhead irrigation when possible.
+- Control weeds that may host the pathogen.
+- Remove and manage crop residue after harvest.
+- Crop rotation can reduce disease pressure.
+- Use tolerant varieties where available.
+
+Chemical Control:
+Some extension sources report chlorothalonil, copper products or mancozeb for target spot. Registration varies by country and time, so only use currently approved products according to the local label.
+
+Source details:
+- Pacific Pests, Pathogens & Weeds, "Tomato target spot"
+- Bayer, "Target Spot of Tomato"

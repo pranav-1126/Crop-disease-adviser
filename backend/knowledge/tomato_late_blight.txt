@@ -1,0 +1,36 @@
+Disease: Tomato Late Blight
+Crop: Tomato
+Classifier class: Tomato___Late_blight
+Causal pathogen: Phytophthora infestans
+Type: Oomycete disease
+Source: University of Minnesota Extension; TNAU Agritech Portal
+
+Description:
+Late blight is a serious disease of tomato and potato. It can spread rapidly under favourable weather and can affect leaves, stems and tomato fruit.
+
+Symptoms:
+- Large dark green-gray to brown blotches develop on leaves.
+- Lesions are irregular and are not usually confined by major leaf veins.
+- In wet conditions, infected tissue may show pale or white growth.
+- Leaflets, petioles and stems can become infected and die.
+- Tomato fruit may develop firm, irregular brown lesions.
+
+Favourable Conditions:
+- Cool to mild temperatures combined with high humidity.
+- Extended periods of leaf wetness, rain, dew or cloudy wet weather.
+- Poor air movement can prolong leaf wetness.
+
+Management and Prevention:
+- Scout frequently, especially during cool and wet weather.
+- Remove badly infected plant material where practical.
+- Improve air circulation and avoid unnecessary overhead irrigation.
+- Avoid planting beside heavily infected crops where practical.
+- Use resistant or tolerant varieties where available.
+- Sanitize tools and manage infected volunteer plants.
+
+Chemical Control:
+Protectant and other registered fungicides can be important when disease risk is high. Active ingredients used in some extension recommendations include mancozeb and other locally registered fungicides, but current registration and resistance-management guidance must be checked before use.
+
+Source details:
+- University of Minnesota Extension, "Late blight of tomato and potato"
+- TNAU Agritech Portal, tomato early and late blight guidance

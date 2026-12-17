@@ -1,0 +1,25 @@
+# Secrets
+.env
+*.env
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Node / React
+node_modules/
+dist/
+build/
+
+# Big or generated files
+vector_store/
+*.h5
+*.keras
+*.pkl
+*.joblib
+
+# OS junk
+Thumbs.db
+.DS_Store

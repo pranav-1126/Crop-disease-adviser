@@ -1,0 +1,34 @@
+Disease: Tomato Bacterial Spot
+Crop: Tomato
+Classifier class: Tomato___Bacterial_spot
+Type: Bacterial disease
+Source: University of Minnesota Extension; UC IPM
+
+Description:
+Tomato bacterial spot is caused by several closely related Xanthomonas bacteria. It can affect leaves, stems, petioles and fruit and is favored by warm, humid or wet conditions.
+
+Symptoms:
+- Small brown to dark spots develop on leaves, often with a yellow halo.
+- Older spots may become dark and can develop a shot-hole appearance when dead centers fall out.
+- Fruit can develop slightly sunken spots that become brown and corky or scabby.
+- Severe infections can cause defoliation and reduce fruit marketability.
+
+Favourable Conditions:
+- Warm, humid weather.
+- Frequent rain, overhead irrigation or prolonged leaf wetness.
+- Infected crop debris, volunteer plants and contaminated seed can help the bacterium persist or spread.
+
+Management and Prevention:
+- Use disease-free or treated seed and healthy transplants.
+- Avoid working in the crop when foliage is wet.
+- Prefer drip or furrow irrigation over overhead irrigation.
+- Remove heavily infected plant material and manage crop residues.
+- Maintain good plant spacing and air circulation.
+- Copper-based products or other registered bactericides may be used where appropriate, but effectiveness depends on local resistance and label recommendations.
+
+Chemical Control:
+Use only products currently registered for tomato bacterial spot in the user's region and follow the product label. Do not rely on pesticides as the only management method.
+
+Source details:
+- University of Minnesota Extension, "Bacterial spot of tomato and pepper"
+- UC IPM, "Bacterial Spot / Tomato / Agriculture: Pest Management Guidelines"

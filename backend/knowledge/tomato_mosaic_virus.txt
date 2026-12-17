@@ -1,0 +1,37 @@
+Disease: Tomato Mosaic Virus
+Crop: Tomato
+Classifier class: Tomato___Tomato_mosaic_virus
+Causal agent: Tomato mosaic virus (ToMV) and related tobamoviruses
+Type: Viral disease
+Source: UC IPM
+
+Description:
+Tomato mosaic disease is associated with tobamoviruses, including Tomato mosaic virus. These viruses can persist in plant material and are easily spread mechanically during handling.
+
+Symptoms:
+- Leaves may show light and dark green mosaic patterns.
+- Leaf shape can become distorted or fern-like.
+- During some conditions, leaves may develop narrow or shoestring-like growth.
+- Fruit can develop abnormal or necrotic patterns.
+- Plant growth and yield may be reduced.
+
+Spread:
+- Commonly spread mechanically by hands, tools, plant contact and infected plant material.
+- Infected seed and contaminated debris can be sources of inoculum.
+- Tobamoviruses are highly stable and can survive in crop residues for long periods.
+
+Management and Prevention:
+- Use clean, tested or treated seed.
+- Use healthy transplants.
+- Maintain strict sanitation during transplanting, pruning and harvesting.
+- Disinfect tools and avoid handling plants unnecessarily.
+- Remove and destroy infected plants or debris where appropriate.
+- Avoid carrying infected plant material between healthy areas.
+- Resistant cultivars may be available for some tobamoviruses.
+
+Chemical Control:
+There is no fungicide that cures a virus-infected tomato plant. Management focuses on preventing introduction and mechanical spread.
+
+Source details:
+- UC IPM, "Tobacco Mosaic / Tomato / Agriculture: Pest Management Guidelines"
+- TNAU Agritech Portal, tomato viral disease guidance

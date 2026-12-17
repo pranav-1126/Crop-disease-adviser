@@ -1,0 +1,38 @@
+Disease: Potato Early Blight
+Crop: Potato
+Classifier class: Potato___Early_blight
+Causal pathogen: Alternaria solani
+Type: Fungal disease
+Source: University of Minnesota Extension
+
+Description:
+Potato early blight is a common fungal disease affecting leaves, stems and tubers. Disease is often more noticeable on older foliage.
+
+Symptoms:
+- Round brown leaf spots develop, often with target-like concentric rings.
+- Severe infection can cause spots to merge and large brown areas to form.
+- Leaves may yellow and die.
+- Stem lesions can be dark and slightly sunken.
+- Tubers may develop dark sunken spots surrounded by a raised purplish-brown border.
+- Corky dry tissue may occur beneath tuber lesions.
+
+Favourable Conditions:
+- Warm and humid weather.
+- Prolonged leaf wetness.
+- Plant stress can increase disease severity.
+
+Management and Prevention:
+- Use healthy seed tubers.
+- Maintain adequate plant nutrition and irrigation to reduce stress.
+- Improve airflow and avoid excessive leaf wetness.
+- Remove or manage infected crop residues.
+- Use crop rotation where practical.
+- Harvest carefully to reduce tuber injury.
+- Choose varieties with improved resistance or tolerance where available.
+
+Chemical Control:
+Protective fungicides can be effective when disease pressure is high. Use only currently registered products according to the potato label and local resistance-management guidance.
+
+Source details:
+- University of Minnesota Extension, "Early blight in tomato and potato"
+- University of Minnesota Extension, potato leaf disease diagnosis

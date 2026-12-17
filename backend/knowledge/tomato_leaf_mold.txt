@@ -1,0 +1,35 @@
+Disease: Tomato Leaf Mold
+Crop: Tomato
+Classifier class: Tomato___Leaf_Mold
+Causal pathogen: Passalora fulva (older name: Fulvia fulva / Cladosporium fulvum)
+Type: Fungal disease
+Source: University of Minnesota Extension
+
+Description:
+Tomato leaf mold is most common in greenhouse and high-tunnel production where humidity remains high. It mainly affects foliage but severe infections can reduce yield.
+
+Symptoms:
+- Pale green to yellow spots appear on the upper surface of older leaves.
+- Olive-green to brown velvety fungal growth develops on the lower leaf surface beneath the spots.
+- Spots may enlarge and merge.
+- Infected leaves may turn brown, wither and die while remaining attached.
+- Severe disease can affect blossoms and fruit.
+
+Favourable Conditions:
+- Relative humidity above about 85 percent.
+- Poor ventilation and prolonged periods of leaf wetness.
+- Dense foliage that prevents rapid drying.
+
+Management and Prevention:
+- Reduce humidity and improve greenhouse ventilation.
+- Increase spacing or manage foliage to improve air circulation.
+- Avoid unnecessary overhead watering.
+- Remove infected leaves and crop debris.
+- Use healthy planting material.
+- Choose resistant varieties where available.
+
+Chemical Control:
+Fungicides may be used where registered and needed, but environmental management and resistant varieties are important components of control. Always follow the local product label.
+
+Source details:
+- University of Minnesota Extension, "Tomato leaf mold"

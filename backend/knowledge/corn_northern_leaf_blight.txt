@@ -1,0 +1,36 @@
+Disease: Corn Northern Leaf Blight
+Crop: Corn (Maize)
+Classifier class: Corn_(maize)___Northern_Leaf_Blight
+Causal pathogen: Exserohilum turcicum
+Type: Fungal disease
+Source: University of Minnesota Extension
+
+Description:
+Northern corn leaf blight is a fungal disease that can reduce photosynthetic leaf area and yield potential, especially in susceptible hybrids.
+
+Symptoms:
+- Long, elliptical or canoe-shaped lesions develop on leaves.
+- Lesions are initially gray-green and later become tan.
+- Lesions commonly begin on lower leaves and move upward.
+- Dark areas of fungal sporulation may be visible under suitable conditions.
+- Severe infection can cause rapid blighting of foliage.
+
+Favourable Conditions:
+- Moderate temperatures, roughly 18–27°C.
+- Prolonged leaf wetness and humid weather.
+- Disease can be more damaging when infection occurs before or around silking.
+- The pathogen can survive on infected corn residue.
+
+Management and Prevention:
+- Select hybrids with good resistance to northern leaf blight.
+- Rotate crops where practical.
+- Manage infected residue with appropriate tillage or residue practices.
+- Scout fields before and around silking.
+- Maintain overall crop health.
+
+Chemical Control:
+Foliar fungicides may be justified in susceptible hybrids when disease risk is high and enough healthy leaf area remains to protect. Follow local labels and resistance-management guidance.
+
+Source details:
+- University of Minnesota Extension, "Northern corn leaf blight"
+- University of Minnesota Extension, 2026 corn disease update

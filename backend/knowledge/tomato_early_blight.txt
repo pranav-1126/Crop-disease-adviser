@@ -1,0 +1,36 @@
+Disease: Tomato Early Blight
+Crop: Tomato
+Classifier class: Tomato___Early_blight
+Causal pathogen: Alternaria solani
+Type: Fungal disease
+Source: University of Minnesota Extension
+
+Description:
+Tomato early blight is a common fungal disease that mainly affects older leaves first, but it can also infect stems and fruit.
+
+Symptoms:
+- Small dark spots commonly begin on older lower leaves.
+- Larger leaf spots often develop distinctive concentric rings, giving a target-like appearance.
+- Yellowing commonly develops around lesions.
+- Severe infection can cause extensive defoliation.
+- Stem lesions may be dark, dry and slightly sunken.
+- Fruit can develop dark lesions, especially near the stem end.
+
+Favourable Conditions:
+- Warm, humid conditions.
+- Prolonged leaf wetness.
+- Disease pressure is increased when susceptible plants are stressed or when infected crop residue remains nearby.
+
+Management and Prevention:
+- Remove or manage infected plant debris.
+- Maintain good spacing and airflow.
+- Avoid unnecessary overhead irrigation and prolonged leaf wetness.
+- Use crop rotation where practical.
+- Monitor older leaves regularly so that disease can be detected early.
+- Resistant or tolerant cultivars can reduce disease severity where available.
+
+Chemical Control:
+Registered fungicides can help protect healthy foliage when disease pressure is high. Use only products approved for tomato in the user's region and follow the label, including application timing and harvest restrictions.
+
+Source details:
+- University of Minnesota Extension, "Early blight in tomato and potato"

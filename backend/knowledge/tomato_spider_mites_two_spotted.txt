@@ -1,0 +1,37 @@
+Pest: Tomato Spider Mites (Two-Spotted Spider Mite)
+Crop: Tomato
+Classifier class: Tomato___Spider_mites Two-spotted_spider_mite
+Scientific name: Tetranychus urticae
+Type: Mite pest
+Source: UC IPM
+
+Description:
+Two-spotted spider mites are tiny plant-feeding mites. They feed by removing cell contents from leaves and can increase rapidly during hot, dry conditions.
+
+Symptoms and Damage:
+- Fine pale stippling or many tiny light dots appear on leaves.
+- Leaves may become yellow, bronzed or dry.
+- Heavy infestations can cause leaf drop and reduced plant vigour.
+- Fine webbing may be visible, especially on the undersides of leaves.
+- Mites are easier to confirm with a hand lens.
+
+Favourable Conditions:
+- Warm or hot weather.
+- Dry, dusty conditions.
+- Water-stressed plants.
+- Repeated use of broad-spectrum insecticides can reduce natural enemies and trigger mite outbreaks.
+
+Management and Prevention:
+- Monitor the undersides of leaves regularly.
+- Maintain adequate irrigation so plants are not water stressed.
+- Reduce dust where practical.
+- Protect natural enemies such as predatory mites and predatory insects.
+- A forceful water spray directed at leaf undersides can reduce mites in some situations.
+- Treat only when mite populations and damage justify treatment.
+
+Chemical Control:
+Miticides or other registered products may be necessary for damaging infestations. Use only products approved for tomato and follow the current label. Avoid unnecessary broad-spectrum insecticides that may destroy mite predators.
+
+Source details:
+- UC IPM, "Spider Mites"
+- UC IPM, "Twospotted Spider Mite"

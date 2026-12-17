@@ -1,0 +1,34 @@
+Disease: Corn Common Rust
+Crop: Corn (Maize)
+Classifier class: Corn_(maize)___Common_rust_
+Causal pathogen: Puccinia sorghi
+Type: Fungal rust disease
+Source: UC IPM; University of Minnesota Extension
+
+Description:
+Common rust produces characteristic rust-coloured pustules on corn foliage. It can occur on leaves and other above-ground plant parts.
+
+Symptoms:
+- Small raised pustules appear on both upper and lower leaf surfaces.
+- Pustules are golden brown to cinnamon brown and may darken as spores mature.
+- Severe infections can cause leaf yellowing and premature death.
+
+Favourable Conditions:
+- Mild or cool temperatures.
+- Very high relative humidity.
+- Heavy dew and prolonged leaf wetness.
+- Disease development is generally suppressed by hotter temperatures.
+
+Management and Prevention:
+- Use resistant hybrids where available.
+- Monitor susceptible fields during cool and wet periods.
+- Avoid unnecessary overhead irrigation that increases leaf wetness.
+- Maintain good crop health.
+- Many commercial situations do not require fungicide treatment when disease levels are low.
+
+Chemical Control:
+Fungicides may be beneficial in some high-risk situations, particularly when disease appears early and significant susceptible leaf area is present. Use only locally registered products and follow the current label.
+
+Source details:
+- UC IPM, "Common Rust / Corn / Agriculture: Pest Management Guidelines"
+- University of Minnesota Extension, "Common rust on corn"
